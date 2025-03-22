@@ -8,7 +8,7 @@ Aquí encontrarás toda la documentación técnica y funcional necesaria para en
 ## 🧭 Índice
 
 - [🔧 Instalación](./📦-Instalación)
-- [🗂️ Estructura del Plugin](./🗂️-Estructura)
+- [🗂️ Estructura del Plugin](./🗂%EF%B8%8F-Estructura-del-plugin)
 - [⚙️ Configuración del plugin](./Configuración-del-Plugin)
 - [🎨 Personalización de estilos](./Personalización)
 - [🚀 Animaciones personalizadas](./Animaciones)
